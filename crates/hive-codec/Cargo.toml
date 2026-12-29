@@ -1,0 +1,13 @@
+[package]
+name = "hive-codec"
+version.workspace = true
+edition.workspace = true
+license = "MIT OR Apache-2.0"
+description = "Adaptive video encoding/decoding pipeline and hardware encoder probing for HIVEConnect"
+
+[dependencies]
+anyhow.workspace = true
+flate2.workspace = true
+hive-capture.workspace = true
+hive-core.workspace = true
+tracing.workspace = true

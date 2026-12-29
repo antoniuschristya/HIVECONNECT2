@@ -1,0 +1,16 @@
+FROM rust:1.83-slim-bookworm AS builder
+WORKDIR /app
+COPY Cargo.toml ./
+COPY crates ./crates
+COPY server/hive-signal ./server/hive-signal
+COPY server/hive-relay ./server/hive-relay
+COPY apps/hive-desktop/src-tauri/Cargo.toml ./apps/hive-desktop/src-tauri/Cargo.toml
+RUN mkdir -p apps/hive-desktop/src-tauri/src && echo "fn main() {}" > apps/hive-desktop/src-tauri/src/main.rs
+RUN cargo build --release -p hive-signal
+
+FROM debian:bookworm-slim
+RUN apt-get update && apt-get install -y ca-certificates && rm -rf /var/lib/apt/lists/*
+COPY --from=builder /app/target/release/hive-signal /usr/local/bin/hive-signal
+EXPOSE 21116
+ENV HIVE_SIGNAL_ADDR=0.0.0.0:21116
+CMD ["hive-signal"]

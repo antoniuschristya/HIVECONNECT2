@@ -1,0 +1,26 @@
+[package]
+name = "hive-desktop"
+version = "0.1.0"
+description = "HIVEConnect Cross-Platform Remote Desktop & Support (Tauri v2)"
+authors = ["HIVEConnect Contributors"]
+license = "AGPL-3.0-or-later"
+edition = "2021"
+
+[lib]
+name = "hive_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow.workspace = true
+base64 = "0.22"
+hive-agent.workspace = true
+hive-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

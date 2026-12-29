@@ -1,0 +1,21 @@
+# Rust / Cargo
+/target/
+**/target/
+Cargo.lock
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+apps/hive-desktop/dist/
+apps/hive-desktop/src-tauri/target/
+apps/hive-desktop/src-tauri/gen/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db

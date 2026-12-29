@@ -1,0 +1,29 @@
+services:
+  hive-signal:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.signal
+    container_name: hive-signal
+    restart: unless-stopped
+    ports:
+      - "21116:21116"
+    environment:
+      - HIVE_SIGNAL_ADDR=0.0.0.0:21116
+      - RUST_LOG=info
+    volumes:
+      - hive_signal_data:/data
+
+  hive-relay:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.relay
+    container_name: hive-relay
+    restart: unless-stopped
+    ports:
+      - "21117:21117"
+    environment:
+      - HIVE_RELAY_ADDR=0.0.0.0:21117
+      - RUST_LOG=info
+
+volumes:
+  hive_signal_data:

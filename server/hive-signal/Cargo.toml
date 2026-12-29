@@ -1,0 +1,20 @@
+[package]
+name = "hive-signal"
+version.workspace = true
+edition.workspace = true
+license = "AGPL-3.0-or-later"
+description = "Lightweight Axum WebSocket signaling and rendezvous server for HIVEConnect"
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+dashmap.workspace = true
+futures-util.workspace = true
+hex.workspace = true
+hive-core.workspace = true
+rand.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

@@ -1,0 +1,25 @@
+[package]
+name = "hive-agent"
+version.workspace = true
+edition.workspace = true
+license = "MIT OR Apache-2.0"
+description = "Host and Client session orchestration tying hive-core, hive-capture, hive-input, and hive-codec together"
+
+[dependencies]
+anyhow.workspace = true
+ed25519-dalek.workspace = true
+futures-util.workspace = true
+hex.workspace = true
+hive-capture.workspace = true
+hive-codec.workspace = true
+hive-core.workspace = true
+hive-input.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
+hive-relay = { path = "../../server/hive-relay" }
+hive-signal = { path = "../../server/hive-signal" }

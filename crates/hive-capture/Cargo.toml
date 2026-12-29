@@ -1,0 +1,10 @@
+[package]
+name = "hive-capture"
+version.workspace = true
+edition.workspace = true
+license = "MIT OR Apache-2.0"
+description = "Cross-platform screen capture abstraction (macOS ScreenCaptureKit/CoreGraphics, Windows DXGI/WGC, and synthetic fallback)"
+
+[dependencies]
+anyhow.workspace = true
+tracing.workspace = true

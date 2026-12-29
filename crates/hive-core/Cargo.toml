@@ -1,0 +1,23 @@
+[package]
+name = "hive-core"
+version.workspace = true
+edition.workspace = true
+license = "MIT OR Apache-2.0"
+description = "Core protocol framing, Ed25519/X25519/ChaCha20-Poly1305 E2EE, signaling types, and P2P/Relay transport for HIVEConnect"
+
+[dependencies]
+anyhow.workspace = true
+bytes.workspace = true
+chacha20poly1305.workspace = true
+ed25519-dalek.workspace = true
+futures-util.workspace = true
+hex.workspace = true
+rand.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+tracing.workspace = true
+x25519-dalek.workspace = true

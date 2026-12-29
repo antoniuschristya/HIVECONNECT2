@@ -1,0 +1,16 @@
+[package]
+name = "hive-relay"
+version.workspace = true
+edition.workspace = true
+license = "AGPL-3.0-or-later"
+description = "Zero-knowledge encrypted packet relay fallback server for HIVEConnect"
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+dashmap.workspace = true
+futures-util.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
