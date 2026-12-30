@@ -7,7 +7,7 @@ Open-Source Cross-Platform Remote Desktop & Remote Support (`Windows x86_64` & `
 HIVEConnect separates signaling (`HIVE-Signal`) from encrypted media & input transport (`P2P UDP` with automatic fallback to `HIVE-Relay`).
 
 ```
-hiveconnect/
+HIVEConnect/
 ├── crates/
 │   ├── hive-core/       # Binary protocol framing, Ed25519 identity, X25519 + ChaCha20-Poly1305 E2EE, P2P & Relay client
 │   ├── hive-capture/    # OS screen capture abstraction (macOS ScreenCaptureKit/CoreGraphics, Windows DXGI/WGC)
